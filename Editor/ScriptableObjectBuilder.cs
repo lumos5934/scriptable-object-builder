@@ -4,8 +4,10 @@ using UnityEditor;
 using UnityEngine;
 using Object = UnityEngine.Object;
 
-namespace LLib.ScriptableObjects
+namespace LLib.ScriptableObject
 {
+    using ScriptableObject = UnityEngine.ScriptableObject;
+    
     public static class ScriptableObjectBuilder
     {
         private sealed class Plan<TSource, TAsset> where TAsset : ScriptableObject
