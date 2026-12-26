@@ -1,0 +1,11 @@
+{
+  "name": "com.llib.scriptableobjectbuilder",
+  "version": "1.0.0",
+  "displayName": "Scriptable Object Builder",
+  "description": "\ub370\uc774\ud130 \ubaa9\ub85d\uc744 \ubc14\ud0d5\uc73c\ub85c ScriptableObject \uc5d0\uc14b\uc744 \uc77c\uad04 \uc0dd\uc131\ud558\uace0 \uac31\uc2e0\ud558\ub294 \uc5d0\ub514\ud130 \uc720\ud2f8\ub9ac\ud2f0\uc785\ub2c8\ub2e4. \uc6d0\ubcf8 \ub370\uc774\ud130\uc640 \uc77c\uce58\ud558\ub294 \uc5d0\uc14b\uc774 \uc788\uc73c\uba74 \uc7ac\uc0ac\uc6a9\ud558\uace0, \uc5c6\uc73c\uba74 \uc0c8\ub85c \uc0dd\uc131\ud569\ub2c8\ub2e4.",
+  "unity": "2022.0",
+  "author": {
+    "name": "LUMOS",
+    "email": "lumos5934@gmail.com"
+  }
+}
